@@ -1192,7 +1192,8 @@
       }
     ],
     "notes": [
-      "source status line: proposed"
+      "source status line: proposed",
+      "Known issue: Correction of 2026-12-08. This case misreads UCC 4A-211, and its text stays as published because the corpus is frozen. Revocation of the agent's authority is not itself a cancellation of the payment order, so it does not stop an unaccepted order by itself. Before acceptance, a cancellation the sender communicates is effective only if it is verified under any applicable security procedure or the bank agrees, and if it reaches the bank in time to act before acceptance (subsections (a) and (b)). After acceptance, a cancellation can still be effective if the receiving bank agrees or a funds-transfer system rule allows it, subject to subsection (c)(1) or (c)(2). Acceptance changes the conditions for cancellation and does not make the order revocation-proof. The corrected reading is the one in draft-pidlisnyi-aps-05, Appendix C. Once revocation is established at an admission boundary, the old grant cannot authorize a new admission there. Whether an order already submitted can be stopped depends on a cancellation the target system's rules recognize."
     ]
   },
   {

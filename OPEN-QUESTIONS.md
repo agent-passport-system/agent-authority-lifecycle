@@ -22,7 +22,7 @@ A completeness claim needs three things we have not settled. What set a boundary
 
 When authority is revoked while a workflow is running, the old grant cannot authorize new effects at the next authorization boundary. What happens to the operation itself (resume under new authority, restart, compensate, stop) depends on the kind of effect. We do not yet have a general model for it.
 
-**Related cases.** LC-B-029 (a receiving institution's acceptance as a terminal boundary a later change does not reach), LC-C-006 (an ancestor found invalid long after the fact), LC-E-008 (which policy version a long-running instance resolves its remaining steps against), LC-E-013 (invalidation arriving mid-run rather than at the next gateway check), LC-E-020 (dormant scheduled authority whose creator is gone).
+**Related cases.** LC-B-029 (bank acceptance changing the conditions for cancelling a submitted payment order, see its known issue), LC-C-006 (an ancestor found invalid long after the fact), LC-E-008 (which policy version a long-running instance resolves its remaining steps against), LC-E-013 (invalidation arriving mid-run rather than at the next gateway check), LC-E-020 (dormant scheduled authority whose creator is gone).
 
 **Related candidates.** BROAD-L6 (the decision at each boundary is fresh), CAND-12 (completed effects stand), CAND-16 (when a recorded change becomes effective). None of them says whether the operation resumes, restarts, compensates or stops.
 
